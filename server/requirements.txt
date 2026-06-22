@@ -1,0 +1,8 @@
+# Purpose: Core dependencies for project
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+python-dotenv
+pydantic-settings
+psycopg2-binary
